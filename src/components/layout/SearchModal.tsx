@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
+import Image from "@/components/ui/ResilientImage";
 import Link from "next/link";
 import { Search, X, ArrowRight, Sparkles } from "lucide-react";
 import { Product } from "@/data/products";
