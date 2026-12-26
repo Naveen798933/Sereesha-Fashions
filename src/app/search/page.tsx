@@ -4,7 +4,7 @@ import * as React from "react";
 import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
+import Image from "@/components/ui/ResilientImage";
 import { Search, Sparkles, Heart, ArrowRight } from "lucide-react";
 import { useCartWishlist } from "@/context/CartWishlistContext";
 import { getCustomerProducts } from "@/lib/catalog";

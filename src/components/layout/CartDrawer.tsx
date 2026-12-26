@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
+import Image from "@/components/ui/ResilientImage";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { X, Trash2, ArrowRight, ShoppingBag, ShieldCheck, Tag, Truck } from "lucide-react";

@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import Image from "next/image";
+import Image from "@/components/ui/ResilientImage";
 import { Heart, ShoppingBag, Check } from "lucide-react";
 import { Product } from "@/data/products";
 import { getCustomerProducts } from "@/lib/catalog";
